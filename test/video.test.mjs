@@ -111,7 +111,7 @@ test('cutlist: refuses edits that cannot work, with a reason', () => {
 test('cutlist: titles cannot break out of the filter', () => {
   const a = toArgs(compile({ clips: [{ file: 'a.mp4', out: 2, title: "It's 50%: a [b], c; d\\e" }] })).join(' ');
   assert.match(a, /drawtext/);
-  assert.doesNotMatch(a, /text='It's/);
+  assert.ok(a.includes("text=It\\\\\\'s 50%\\\\: a \\[b\\]\\, c\\; d\\\\\\\\e:"), a);
 });
 test('cutlist: a real render has the promised length, size and sound', { skip: !FF }, () => {
   const d = folder({ 'e.json': { size: '270x480', output: 'o.mp4', clips: [{ file: 'a.mp4', in: 0.5, out: 2.5, title: "It's 50%: a [b], c; d" }, { file: 'silent.mp4', out: 3, speed: 1.5, fit: 'blur', transition: { type: 'wipeleft', length: 0.4 } }, { file: 'p.png', out: 1.5, zoom: true }, { file: 'a.mp4', out: 1, fit: 'pad', speed: 0.5, transition: 'fade' }], music: { file: 's.wav', duck: true, loop: true } }, 's.wav': clicks(120, 2) });
