@@ -1,0 +1,33 @@
+{
+  "bible": {
+    "mai": "Mai, a woman of 30 with a short black bob, a cream linen shirt and a thin silver ring",
+    "kitchen": "a narrow kitchen with green tiles and one tall window on the left"
+  },
+  "style": "35mm film, soft window light, muted greens",
+  "shots": [
+    {
+      "id": "1",
+      "scene": 1,
+      "seconds": 4,
+      "time": "morning",
+      "camera": "wide, slow push in",
+      "prompt": "{mai} pours tea in {kitchen}."
+    },
+    {
+      "id": "2",
+      "scene": 1,
+      "seconds": 3,
+      "time": "morning",
+      "camera": "close-up",
+      "prompt": "Mai, in a blue dress, smells the tea in {kitchen}."
+    },
+    {
+      "id": "3",
+      "scene": 1,
+      "seconds": 12,
+      "time": "night",
+      "camera": "pan right, then zoom out",
+      "prompt": "{mai} walks to the window, no people outside."
+    }
+  ]
+}

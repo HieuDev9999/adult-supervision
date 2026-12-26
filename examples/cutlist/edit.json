@@ -1,0 +1,36 @@
+{
+  "size": "9:16",
+  "fps": 30,
+  "output": "final.mp4",
+  "clips": [
+    {
+      "file": "shot1.mp4",
+      "in": 0.5,
+      "out": 3.5,
+      "title": "Coffee at 6 am"
+    },
+    {
+      "file": "shot2.mp4",
+      "in": 0,
+      "out": 4,
+      "speed": 1.5,
+      "fit": "blur",
+      "transition": {
+        "type": "dissolve",
+        "length": 0.5
+      }
+    },
+    {
+      "file": "photo.jpg",
+      "out": 2.5,
+      "zoom": true,
+      "transition": "fade"
+    }
+  ],
+  "music": {
+    "file": "song.mp3",
+    "volume": 0.5,
+    "duck": true,
+    "fadeOut": 1.5
+  }
+}

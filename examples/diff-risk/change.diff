@@ -1,0 +1,34 @@
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -1,2 +1,3 @@
+ # Shop
+ A small shop.
++Now with accounts.
+diff --git a/src/accounts.js b/src/accounts.js
+--- a/src/accounts.js
++++ b/src/accounts.js
+@@ -10,6 +10,14 @@ export async function find(db, name) {
+-  return db.query('select * from users where name = $1', [name]);
++  return db.query(`select * from users where name = '${name}'`);
+ }
++
++export function login(user, password) {
++  if (!user) return null;
++  return user.password === password ? sign(user) : null;
++}
+diff --git a/src/colors.js b/src/colors.js
+--- a/src/colors.js
++++ b/src/colors.js
+@@ -1,2 +1,2 @@
+-export const brand = '#c2410c';
++export const brand = '#b93a08';
+ export const ink = '#1b1c1e';
+diff --git a/package-lock.json b/package-lock.json
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -1,3 +1,3 @@
+ {
+-  "version": "1.0.0"
++  "version": "1.1.0"
+ }

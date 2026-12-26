@@ -1,0 +1,17 @@
+{
+  "name": "adult-supervision",
+  "version": "1.0.0",
+  "description": "30 small tools that catch what Claude, ChatGPT, Gemini and Codex get wrong. Agent skills and command line tools, with nothing to install.",
+  "type": "module",
+  "bin": { "adult-supervision": "bin/adult-supervision.mjs" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node tools/sync.mjs && node tools/build.mjs",
+    "check": "node tools/sync.mjs --check && node tools/build.mjs --check"
+  },
+  "engines": { "node": ">=18" },
+  "files": ["bin", "skills", "tools", "docs", ".claude-plugin"],
+  "repository": { "type": "git", "url": "git+https://github.com/HieuDev9999/adult-supervision.git" },
+  "keywords": ["agent-skills", "claude-code", "codex", "gemini-cli", "antigravity", "cursor", "chatgpt", "mcp", "ai-tools", "token-saving"],
+  "license": "MIT"
+}

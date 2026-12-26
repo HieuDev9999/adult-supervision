@@ -1,0 +1,56 @@
+{
+  "command": "node small-model.mjs",
+  "prompt": "Extract the order as JSON with \"item\" and \"qty\" (a number). Reply with JSON only.\n\n{{text}}",
+  "cases": [
+    {
+      "name": "plain order",
+      "vars": {
+        "text": "Two blue mugs please"
+      },
+      "checks": [
+        {
+          "json": true
+        },
+        {
+          "schema": {
+            "type": "object",
+            "required": [
+              "item",
+              "qty"
+            ],
+            "properties": {
+              "qty": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "number in words",
+      "vars": {
+        "text": "A dozen eggs"
+      },
+      "checks": [
+        {
+          "matches": "\"qty\":\\s*12"
+        }
+      ]
+    },
+    {
+      "name": "nothing ordered",
+      "vars": {
+        "text": "What time do you open?"
+      },
+      "checks": [
+        {
+          "json": true
+        },
+        {
+          "maxWords": 20
+        }
+      ]
+    }
+  ]
+}

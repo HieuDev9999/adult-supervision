@@ -1,0 +1,12 @@
+Sure! Here is the order you asked for:
+
+```json
+{
+  item: 'Desk lamp',   // the brass one
+  "qty": "2",
+  "Size": "large",
+  "note": "He said "no rush" twice",
+}
+```
+
+Anything else I can help with?

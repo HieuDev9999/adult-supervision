@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120">
+  <defs><linearGradient id="g"><stop offset="0" stop-color="#c2410c"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>
+  <circle id="ring" cx="60.0000001" cy="60" r="50.33333333" fill="url(#gradient)"/>
+  <path id="ring" d="M40 60L55 75L82 46" fill="none"/>
+  <circle cx="260" cy="60" r="12" fill="#1b1c1e"/>
+</svg>

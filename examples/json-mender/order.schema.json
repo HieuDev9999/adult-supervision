@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "required": [
+    "item",
+    "qty",
+    "size"
+  ],
+  "properties": {
+    "item": {
+      "type": "string"
+    },
+    "qty": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "size": {
+      "enum": [
+        "Small",
+        "Large"
+      ]
+    },
+    "note": {
+      "type": "string"
+    }
+  }
+}

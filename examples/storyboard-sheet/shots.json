@@ -1,0 +1,49 @@
+{
+  "title": "Morning tea",
+  "bible": {
+    "mai": "Mai, a woman of 30 with a short black bob",
+    "kitchen": "a narrow kitchen with green tiles"
+  },
+  "style": "35mm film, soft window light",
+  "shots": [
+    {
+      "id": "1",
+      "seconds": 4,
+      "camera": "wide, slow push in",
+      "prompt": "The empty beach at sunrise",
+      "audio": "waves"
+    },
+    {
+      "id": "2",
+      "seconds": 3,
+      "camera": "medium, static",
+      "prompt": "{mai} pours tea in {kitchen}",
+      "audio": "kettle"
+    },
+    {
+      "id": "3",
+      "seconds": 2,
+      "camera": "close-up",
+      "prompt": "{mai} smells the tea and smiles"
+    },
+    {
+      "id": "4",
+      "seconds": 2.5,
+      "camera": "medium, pan right",
+      "prompt": "Two friends laugh at the table"
+    },
+    {
+      "id": "5",
+      "seconds": 3,
+      "camera": "full figure, tilt up",
+      "prompt": "{mai} walks out into the evening"
+    },
+    {
+      "id": "6",
+      "seconds": 3,
+      "camera": "wide, pull back",
+      "prompt": "The house at night with one lit window",
+      "note": "End title here"
+    }
+  ]
+}

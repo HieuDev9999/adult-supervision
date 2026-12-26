@@ -1,0 +1,120 @@
+{
+  "name": "adult-supervision",
+  "owner": {
+    "name": "HieuDev9999"
+  },
+  "metadata": {
+    "description": "Thirty small tools that catch what AI models get wrong",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "everything",
+      "description": "All 30 tools",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/test-guard",
+        "./skills/blast-radius",
+        "./skills/phantom-deps",
+        "./skills/patch-surgeon",
+        "./skills/diff-risk",
+        "./skills/log-distill",
+        "./skills/context-pack",
+        "./skills/attempt-ledger",
+        "./skills/overflow-hunt",
+        "./skills/contrast-fix",
+        "./skills/palette-forge",
+        "./skills/token-mine",
+        "./skills/svg-doctor",
+        "./skills/pixel-diff",
+        "./skills/cutlist",
+        "./skills/beat-cut",
+        "./skills/silence-cut",
+        "./skills/caption-fit",
+        "./skills/shot-lint",
+        "./skills/storyboard-sheet",
+        "./skills/prompt-lint",
+        "./skills/prompt-regress",
+        "./skills/json-mender",
+        "./skills/skill-audit",
+        "./skills/skill-port",
+        "./skills/mcp-lint",
+        "./skills/context-diet",
+        "./skills/session-autopsy",
+        "./skills/model-router",
+        "./skills/voice-match"
+      ]
+    },
+    {
+      "name": "just-code",
+      "description": "Code: test-guard, phantom-deps, patch-surgeon, diff-risk, log-distill, context-pack, attempt-ledger",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/test-guard",
+        "./skills/phantom-deps",
+        "./skills/patch-surgeon",
+        "./skills/diff-risk",
+        "./skills/log-distill",
+        "./skills/context-pack",
+        "./skills/attempt-ledger"
+      ]
+    },
+    {
+      "name": "just-design",
+      "description": "Design: overflow-hunt, contrast-fix, palette-forge, token-mine, svg-doctor, pixel-diff",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/overflow-hunt",
+        "./skills/contrast-fix",
+        "./skills/palette-forge",
+        "./skills/token-mine",
+        "./skills/svg-doctor",
+        "./skills/pixel-diff"
+      ]
+    },
+    {
+      "name": "just-video",
+      "description": "Video and sound: cutlist, beat-cut, silence-cut, caption-fit, shot-lint, storyboard-sheet",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/cutlist",
+        "./skills/beat-cut",
+        "./skills/silence-cut",
+        "./skills/caption-fit",
+        "./skills/shot-lint",
+        "./skills/storyboard-sheet"
+      ]
+    },
+    {
+      "name": "just-ai",
+      "description": "Prompts, skills and tools for models: prompt-lint, prompt-regress, json-mender, skill-audit, skill-port, mcp-lint",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/prompt-lint",
+        "./skills/prompt-regress",
+        "./skills/json-mender",
+        "./skills/skill-audit",
+        "./skills/skill-port",
+        "./skills/mcp-lint"
+      ]
+    },
+    {
+      "name": "just-auto",
+      "description": "Agents and automation: blast-radius, context-diet, session-autopsy, model-router, voice-match",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/blast-radius",
+        "./skills/context-diet",
+        "./skills/session-autopsy",
+        "./skills/model-router",
+        "./skills/voice-match"
+      ]
+    }
+  ]
+}

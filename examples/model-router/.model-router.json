@@ -1,0 +1,288 @@
+{
+  "models": [
+    {
+      "name": "small",
+      "price": 1
+    },
+    {
+      "name": "medium",
+      "price": 3
+    },
+    {
+      "name": "large",
+      "price": 8
+    }
+  ],
+  "log": [
+    {
+      "kind": "tests",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "large",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "large",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "large",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "medium",
+      "ok": false,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "large",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "small",
+      "ok": false,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "medium",
+      "ok": false,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "large",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "small",
+      "ok": false,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "large",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "large",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "large",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "large",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "small",
+      "ok": false,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "medium",
+      "ok": false,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "medium",
+      "ok": false,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "small",
+      "ok": false,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "debugging",
+      "model": "large",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "rename",
+      "model": "small",
+      "ok": true,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "small",
+      "ok": false,
+      "at": "2026-12-20"
+    },
+    {
+      "kind": "tests",
+      "model": "medium",
+      "ok": true,
+      "at": "2026-12-20"
+    }
+  ]
+}

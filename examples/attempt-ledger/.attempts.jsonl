@@ -1,0 +1,3 @@
+{"at": "2026-12-20", "goal": "stop the double redirect after login", "tried": "clear the session cookie on logout", "result": "failed", "why": "the cookie is httpOnly, so the page cannot clear it", "files": ["src/auth.js"]}
+{"at": "2026-12-21", "goal": "stop the double redirect after login", "tried": "raise the token lifetime to an hour", "result": "failed", "why": "the redirect happens on the first request too", "files": ["src/auth.js"]}
+{"at": "2026-12-21", "goal": "stop the double redirect after login", "tried": "check the token once in the router and not again in the page guard", "result": "worked", "why": "both checks sent the user to /login", "files": ["src/router.js", "src/guard.js"]}

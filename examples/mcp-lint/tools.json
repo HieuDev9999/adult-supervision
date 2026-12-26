@@ -1,0 +1,83 @@
+{
+  "tools": [
+    {
+      "name": "get_user",
+      "description": "Look up one user by id and return name, email and plan.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The user id, like u_123"
+          }
+        },
+        "required": [
+          "id"
+        ]
+      }
+    },
+    {
+      "name": "fetch_user",
+      "description": "Fetch user",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "search orders",
+      "description": "Search the orders of a shop by date, state and customer.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "states": {
+            "type": "array",
+            "description": "Order states to include"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Most results to return"
+          }
+        },
+        "required": [
+          "since"
+        ]
+      }
+    },
+    {
+      "name": "refund_order",
+      "description": "Send the money for an order back to the customer. This cannot be undone.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "order_id": {
+            "type": "string",
+            "description": "The order id"
+          },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "damaged",
+              "late",
+              "other"
+            ]
+          }
+        },
+        "required": [
+          "order_id",
+          "reason"
+        ]
+      },
+      "annotations": {
+        "destructiveHint": true
+      }
+    }
+  ]
+}
